@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "songs": [
+    {
+      "id": "001",
+      "title": "Zoro",
+      "artist": "Unknown",
+      "duration_seconds": 281,
+      "file": "zoro.mp3"
+    }
+  ]
+}
