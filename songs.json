@@ -3,9 +3,9 @@
   "songs": [
     {
       "id": "001",
-      "title": "ZORA",
+      "title": "Zoro",
       "artist": "WUYS & KIT",
-      "duration_seconds": 281,
+      "duration_seconds": 282,
       "file": "zoro.mp3"
     },
     {
@@ -13,7 +13,7 @@
       "title": "Aasa Kooda",
       "artist": "Sai Abhyankkar & Sai Smriti",
       "duration_seconds": 229,
-      "file": "Aasa Kooda.mp3"
+      "file": "Aasa%20Kooda.mp3"
     },
     {
       "id": "003",
@@ -41,7 +41,7 @@
       "title": "Love Me Not",
       "artist": "Ravyn Lenae",
       "duration_seconds": 287,
-      "file": "love me not.mp3"
+      "file": "love%20me%20not.mp3"
     },
     {
       "id": "007",
@@ -55,14 +55,14 @@
       "title": "I Wanna Be Yours",
       "artist": "Arctic Monkeys",
       "duration_seconds": 223,
-      "file": "i wanna be yours.mp3"
+      "file": "i%20wanna%20be%20yours.mp3"
     },
     {
       "id": "009",
       "title": "Heat Waves",
       "artist": "Glass Animals",
       "duration_seconds": 262,
-      "file": "Heat Waves.mp3"
+      "file": "Heat%20Waves.mp3"
     },
     {
       "id": "010",
@@ -104,7 +104,7 @@
       "title": "One Sun One Moon",
       "artist": "Anirudh Ravichander & M.S Krsna",
       "duration_seconds": 216,
-      "file": "One Sun One Moon.mp3"
+      "file": "One%20Sun%20One%20Moon.mp3"
     },
     {
       "id": "016",
@@ -118,14 +118,14 @@
       "title": "I Like Me Better",
       "artist": "Lauv",
       "duration_seconds": 233,
-      "file": "l like me better.mp3"
+      "file": "l%20like%20me%20better.mp3"
     },
     {
       "id": "018",
-      "title": "slient edit",
+      "title": "Silent Edit",
       "artist": "Akuran",
       "duration_seconds": 147,
-      "file": "slient edit.mp3"
+      "file": "slient%20edit.mp3"
     },
     {
       "id": "019",
@@ -146,14 +146,14 @@
       "title": "All the Stars",
       "artist": "Kendrick Lamar & SZA",
       "duration_seconds": 278,
-      "file": "all the stars.mp3"
+      "file": "all%20the%20stars.mp3"
     },
     {
       "id": "022",
       "title": "Love Story",
       "artist": "Indila",
       "duration_seconds": 326,
-      "file": "love story.mp3"
+      "file": "love%20story.mp3"
     },
     {
       "id": "023",
